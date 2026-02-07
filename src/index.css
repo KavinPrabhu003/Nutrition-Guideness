@@ -1,0 +1,247 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* NutriWell Design System - Fresh Wellness Theme */
+
+@layer base {
+  :root {
+    /* Core wellness palette - fresh greens and calming teals */
+    --background: 150 20% 98%;
+    --foreground: 160 30% 15%;
+
+    --card: 0 0% 100%;
+    --card-foreground: 160 30% 15%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 160 30% 15%;
+
+    /* Primary - Fresh Teal Green */
+    --primary: 166 72% 40%;
+    --primary-foreground: 0 0% 100%;
+
+    /* Secondary - Light Mint */
+    --secondary: 158 40% 92%;
+    --secondary-foreground: 160 30% 20%;
+
+    /* Muted - Soft sage */
+    --muted: 150 20% 94%;
+    --muted-foreground: 160 15% 45%;
+
+    /* Accent - Coral/Peach for CTAs */
+    --accent: 16 85% 62%;
+    --accent-foreground: 0 0% 100%;
+
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 210 40% 98%;
+
+    --border: 150 20% 88%;
+    --input: 150 20% 88%;
+    --ring: 166 72% 40%;
+
+    --radius: 0.75rem;
+
+    /* Custom wellness colors */
+    --wellness-green: 166 72% 40%;
+    --wellness-green-light: 166 60% 95%;
+    --wellness-teal: 174 65% 45%;
+    --wellness-mint: 158 50% 85%;
+    --wellness-coral: 16 85% 62%;
+    --wellness-coral-light: 16 85% 95%;
+    --wellness-sage: 145 25% 70%;
+    --wellness-cream: 45 30% 96%;
+
+    /* Gradients */
+    --gradient-hero: linear-gradient(135deg, hsl(166, 72%, 40%) 0%, hsl(174, 65%, 45%) 100%);
+    --gradient-accent: linear-gradient(135deg, hsl(16, 85%, 62%) 0%, hsl(25, 90%, 65%) 100%);
+    --gradient-subtle: linear-gradient(180deg, hsl(150, 20%, 98%) 0%, hsl(158, 40%, 96%) 100%);
+    --gradient-card: linear-gradient(145deg, hsl(0, 0%, 100%) 0%, hsl(158, 40%, 98%) 100%);
+
+    /* Shadows */
+    --shadow-sm: 0 2px 8px hsl(166 72% 40% / 0.08);
+    --shadow-md: 0 4px 16px hsl(166 72% 40% / 0.12);
+    --shadow-lg: 0 8px 32px hsl(166 72% 40% / 0.15);
+    --shadow-glow: 0 0 40px hsl(166 72% 40% / 0.25);
+
+    --sidebar-background: 0 0% 98%;
+    --sidebar-foreground: 240 5.3% 26.1%;
+    --sidebar-primary: 240 5.9% 10%;
+    --sidebar-primary-foreground: 0 0% 98%;
+    --sidebar-accent: 240 4.8% 95.9%;
+    --sidebar-accent-foreground: 240 5.9% 10%;
+    --sidebar-border: 220 13% 91%;
+    --sidebar-ring: 217.2 91.2% 59.8%;
+  }
+
+  .dark {
+    --background: 160 25% 8%;
+    --foreground: 150 15% 95%;
+
+    --card: 160 20% 12%;
+    --card-foreground: 150 15% 95%;
+
+    --popover: 160 20% 12%;
+    --popover-foreground: 150 15% 95%;
+
+    --primary: 166 72% 50%;
+    --primary-foreground: 160 30% 10%;
+
+    --secondary: 160 20% 18%;
+    --secondary-foreground: 150 15% 90%;
+
+    --muted: 160 15% 20%;
+    --muted-foreground: 150 10% 60%;
+
+    --accent: 16 85% 58%;
+    --accent-foreground: 0 0% 100%;
+
+    --destructive: 0 62.8% 45%;
+    --destructive-foreground: 210 40% 98%;
+
+    --border: 160 15% 20%;
+    --input: 160 15% 20%;
+    --ring: 166 72% 50%;
+
+    --wellness-green: 166 72% 50%;
+    --wellness-green-light: 166 40% 15%;
+    --wellness-teal: 174 65% 50%;
+    --wellness-mint: 158 30% 25%;
+    --wellness-coral: 16 85% 58%;
+    --wellness-coral-light: 16 50% 15%;
+    --wellness-sage: 145 20% 40%;
+    --wellness-cream: 45 10% 15%;
+
+    --gradient-hero: linear-gradient(135deg, hsl(166, 72%, 50%) 0%, hsl(174, 65%, 50%) 100%);
+    --gradient-accent: linear-gradient(135deg, hsl(16, 85%, 58%) 0%, hsl(25, 90%, 60%) 100%);
+    --gradient-subtle: linear-gradient(180deg, hsl(160, 25%, 8%) 0%, hsl(160, 20%, 10%) 100%);
+    --gradient-card: linear-gradient(145deg, hsl(160, 20%, 12%) 0%, hsl(160, 15%, 14%) 100%);
+
+    --shadow-sm: 0 2px 8px hsl(0 0% 0% / 0.3);
+    --shadow-md: 0 4px 16px hsl(0 0% 0% / 0.4);
+    --shadow-lg: 0 8px 32px hsl(0 0% 0% / 0.5);
+    --shadow-glow: 0 0 40px hsl(166 72% 50% / 0.2);
+
+    --sidebar-background: 240 5.9% 10%;
+    --sidebar-foreground: 240 4.8% 95.9%;
+    --sidebar-primary: 224.3 76.3% 48%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 240 3.7% 15.9%;
+    --sidebar-accent-foreground: 240 4.8% 95.9%;
+    --sidebar-border: 240 3.7% 15.9%;
+    --sidebar-ring: 217.2 91.2% 59.8%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground antialiased;
+    font-feature-settings: "rlig" 1, "calt" 1;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-display tracking-tight;
+  }
+}
+
+@layer components {
+  /* Glass morphism card */
+  .glass-card {
+    @apply bg-card/80 backdrop-blur-md border border-border/50 rounded-2xl;
+    box-shadow: var(--shadow-md);
+  }
+
+  /* Gradient backgrounds */
+  .bg-gradient-hero {
+    background: var(--gradient-hero);
+  }
+
+  .bg-gradient-accent {
+    background: var(--gradient-accent);
+  }
+
+  .bg-gradient-subtle {
+    background: var(--gradient-subtle);
+  }
+
+  .bg-gradient-card {
+    background: var(--gradient-card);
+  }
+
+  /* Text gradients */
+  .text-gradient-hero {
+    @apply bg-clip-text text-transparent;
+    background: var(--gradient-hero);
+  }
+
+  .text-gradient-accent {
+    @apply bg-clip-text text-transparent;
+    background: var(--gradient-accent);
+  }
+
+  /* Wellness shadows */
+  .shadow-wellness {
+    box-shadow: var(--shadow-md);
+  }
+
+  .shadow-wellness-lg {
+    box-shadow: var(--shadow-lg);
+  }
+
+  .shadow-glow {
+    box-shadow: var(--shadow-glow);
+  }
+
+  /* Hover lift effect */
+  .hover-lift {
+    @apply transition-all duration-300 ease-out;
+  }
+
+  .hover-lift:hover {
+    @apply -translate-y-1;
+    box-shadow: var(--shadow-lg);
+  }
+
+  /* Decorative blob */
+  .blob {
+    @apply absolute rounded-full blur-3xl opacity-30;
+    background: var(--gradient-hero);
+  }
+
+  /* Section padding */
+  .section-padding {
+    @apply py-16 md:py-24 lg:py-32;
+  }
+
+  /* Container with max width */
+  .container-narrow {
+    @apply max-w-4xl mx-auto px-4 sm:px-6 lg:px-8;
+  }
+
+  .container-wide {
+    @apply max-w-7xl mx-auto px-4 sm:px-6 lg:px-8;
+  }
+}
+
+@layer utilities {
+  /* Animation delays */
+  .animation-delay-150 {
+    animation-delay: 150ms;
+  }
+  
+  .animation-delay-300 {
+    animation-delay: 300ms;
+  }
+  
+  .animation-delay-500 {
+    animation-delay: 500ms;
+  }
+
+  /* Scroll snap */
+  .scroll-smooth {
+    scroll-behavior: smooth;
+  }
+}
